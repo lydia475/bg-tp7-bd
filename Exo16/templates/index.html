@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Gestion des personnes</title>
+    <!-- Feuille de style (livrable : TP slide 2) -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Tableau des personnes (voir TP slide 48 et cours slide 104) -->
+    <table>
+        <tr><th>N°</th><th>Nom</th><th>Prénom</th><th>Points</th></tr>
+        <!-- Boucle sur les données (voir cours slide 104) -->
+        {% for d in data %}
+        <tr><td>{{ d[0] }}</td><td>{{ d[1] }}</td><td>{{ d[2] }}</td><td>{{ '%g'|format(d[3] or 0) }}</td></tr>
+        {% endfor %}
+    </table>
+    <!-- Nombre de lignes et total (voir TP slide 48) -->
+    <div class="resume"><span>{{ data|length }} ligne(s)</span><span>Total point(s)= {{ '%g'|format(total) }}</span></div>
+    <!-- Boutons de navigation (voir TP slides 48-49) -->
+    <div class="actions">
+        <a class="console" href="/dataJson">Console Tableau</a>
+        <a class="supprimer" href="/formDelete">Supprimer</a>
+        <a class="modifier" href="/formUpdate">Modifier</a>
+        <a class="ajouter" href="/formAdd">Ajouter</a>
+    </div>
+</body>
+</html>

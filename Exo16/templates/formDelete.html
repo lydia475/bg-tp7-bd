@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Supprimer</title>
+    <!-- Feuille de style (livrable : TP slide 2) -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Formulaire (voir TP slide 40) -->
+    <form action="/deletePerson" method="POST">
+        <p>id: <input type="number" name="valId" id="form_id" required></p>
+        <!-- Valider ou annuler (voir TP slide 49) -->
+        <button type="submit" class="supprimer">Supprimer</button>
+        <a class="annuler" href="/">Annuler</a>
+    </form>
+</body>
+</html>

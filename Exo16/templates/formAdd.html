@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Ajouter</title>
+    <!-- Feuille de style (livrable : TP slide 2) -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Formulaire (voir TP slide 32) -->
+    <form action="/addPerson" method="POST">
+        <p>Nom: <input type="text" name="valNom" id="form_nom" required></p>
+        <p>Prénom: <input type="text" name="valPrenom" id="form_prenom" required></p>
+        <p>Points: <input type="number" step="any" name="valPoints" id="form_points" required></p>
+        <!-- Valider ou annuler (voir TP slide 49) -->
+        <button type="submit" class="ajouter">Ajouter</button>
+        <a class="annuler" href="/">Annuler</a>
+    </form>
+</body>
+</html>

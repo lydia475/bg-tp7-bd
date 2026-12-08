@@ -1,0 +1,17 @@
+/* Style de l'application (voir TP slide 48) */
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; }
+/* Tableau */
+table { width: 100%; border-collapse: collapse; }
+th { background: #0a7fba; color: white; }
+th, td { border: 1px solid #ddd; padding: 10px; }
+/* Ligne du total */
+.resume { display: flex; justify-content: space-between; background: #eee; padding: 10px; }
+/* Zone des boutons */
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+/* Boutons */
+a, button { padding: 8px 14px; border: none; color: white; text-decoration: none; font-size: 14px; cursor: pointer; }
+.console { background: #b8860b; }
+.supprimer { background: red; }
+.modifier { background: black; }
+.ajouter { background: #00a800; }
+.annuler { background: #777; }

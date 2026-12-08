@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Ajouter une personne</title>
+</head>
+<body>
+    <!-- Formulaire envoyé à la route /addPerson (voir TP slide 32 et cours slide 107) -->
+    <form action="/addPerson" method="POST">
+        <!-- Champ du nom (voir TP slide 32) -->
+        <p>Nom: <input type="text" name="valNom" id="form_nom"></p>
+        <!-- Champ du prénom (voir TP slide 32) -->
+        <p>Prénom: <input type="text" name="valPrenom" id="form_prenom"></p>
+        <!-- Champ des points (voir TP slide 32) -->
+        <p>Points: <input type="text" name="valPoints" id="form_points"></p>
+        <!-- Bouton d'envoi (voir TP slide 32) -->
+        <input type="submit" value="Insérer">
+    </form>
+</body>
+</html>
